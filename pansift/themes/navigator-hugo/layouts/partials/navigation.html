@@ -1,6 +1,6 @@
 {{ "<!-- Shutdown Banner -->" | safeHTML }}
 <div style="background:#fef3c7;border-bottom:1px solid #f59e0b;padding:10px 16px;text-align:center;font-size:0.9rem;font-weight:500;color:#92400e;line-height:1.4;">
-  PanSift is shutting down on <strong>July 1st 2026</strong>. &nbsp;<a href="https://app.pansift.com/announcements" target="_blank" rel="noopener" style="color:#b45309;text-decoration:underline;">Read the announcement &rarr;</a>
+  PanSift has shutdown as of <strong>1st July 2026</strong>.
 </div>
 {{ "<!-- Fixed Navigation -->" | safeHTML }}
 <section class="header navigation">
@@ -53,7 +53,7 @@
 																																								}).on('autocomplete:selected', function(event, suggestion, dataset) {
 																																															search_term = (suggestion.host).replace(/-/g, '%20');
 																																															// console.log("https://app.pansift.com/demo?filterrific%5Bsearch_query%5D="+search_term);
-																																															window.open("https://app.pansift.com/demo?filterrific%5Bsearch_query%5D="+search_term, "_blank");
+																																															window.open("/", "_blank");
 																																															// location.href = "https://app.pansift.com/demo";
 																																														});
 																										}
@@ -86,10 +86,10 @@
 			<a target="_blank" href="https://app.pansift.com/demo/logout_demo_login" style="white-space:nowrap;" rel="nofollow" onclick="ga(google_tracker_name+'.send','event','Client','login_from_navigation');" class="nav-link">Login</a>
 			</li -->
 			<li class="nav-item">
-				<a target="_blank" id="nav_sign_up" href="https://app.pansift.com/demo/logout_demo" style="white-space:nowrap;" rel="nofollow" onclick="ga(google_tracker_name+'.send','event','Client','sign_up_from_navigation');" class="nav-link">Sign Up</a>
+				<a target="_blank" id="nav_sign_up" href="#" style="white-space:nowrap;" rel="nofollow" onclick="ga(google_tracker_name+'.send','event','Client','sign_up_from_navigation');" class="nav-link">Sign Up</a>
 			</li>
 			<li class="nav-item ml-2" style="margin-top: 2px !important">
-				<a target="_blank" id="nav_instant_demo" href="https://app.pansift.com/demo?first_insight=true" style="border-radius: 10px;white-space:nowrap; padding: .1rem .5rem !important;" rel="nofollow" onclick="ga(google_tracker_name+'.send','event','Client','visit_demo_from_navigation');" class="btn btn-sm btn-primary nav-cta" style="border-radius: 10px;"><span class="align-middle" style="font-size: 1.1em; font-weight: 900;"> {{ with .Site.Params.btnTxt }}{{ . | safeHTML }}{{ end }} </span></a>
+				<a target="_blank" id="nav_instant_demo" href="#" style="border-radius: 10px;white-space:nowrap; padding: .1rem .5rem !important;" rel="nofollow" onclick="ga(google_tracker_name+'.send','event','Client','visit_demo_from_navigation');" class="btn btn-sm btn-primary nav-cta" style="border-radius: 10px;"><span class="align-middle" style="font-size: 1.1em; font-weight: 900;"> {{ with .Site.Params.btnTxt }}{{ . | safeHTML }}{{ end }} </span></a>
 			</li>
 						</ul>
 					</div>

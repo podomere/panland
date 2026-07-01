@@ -32,5 +32,5 @@ tabItem   :
       PanSift empowers you and your team to rapidly diagnose a whole host of issues <strong>remotely and retrospectively</strong>. Insights are built on full fidelity, high cardinality data, presented simply. Whether for family or work, find peace of mind and reduce everyone's stress by embracing the type of monitoring you do for your servers, but on the user edge! 
     icon      : fas fa-robot
     button_text: One Click Instant Demo
-    button_link: https://app.pansift.com/demo?first_insight=true
+    button_link: "#"
     button_link_target: _blank
